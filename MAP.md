@@ -1,6 +1,6 @@
 # portfolio map
 
-Last session: 2026-12-15, homepage and resume page (ONR capstone, AI research and independent projects added).
+Last session: 2026-12-15, resume PDF (refreshed to the current version).
 
 Legend: green = done.
 
