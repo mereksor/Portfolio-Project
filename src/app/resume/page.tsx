@@ -96,7 +96,7 @@ export default function ResumePage() {
               Cornell University &middot; with Professor Manzoor
             </p>
             <p className="mt-2 text-sm text-ink-muted">
-              Student research on AI agents and digital twins: using simulation to study how well AI can model the way people make decisions. Currently in the early design stage.
+              Student research on AI agents and digital twins: using simulation to study how well AI can model the way people make decisions. Now in early design, culminating in a longer simulation and evaluation, with a long-form blog post coming next semester.
             </p>
           </div>
           <div>

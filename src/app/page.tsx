@@ -33,7 +33,7 @@ const nowItems: NowItem[] = [
     title: "Applied AI Research",
     org: "Cornell University, with Professor Manzoor",
     dates: "Ongoing",
-    body: "Student research on AI agents and digital twins: using simulation to study how well AI can model the way people make decisions. Currently in the early design stage.",
+    body: "Student research on AI agents and digital twins: using simulation to study how well AI can model the way people make decisions. Now in early design, culminating in a longer simulation and evaluation, with a long-form blog post coming next semester.",
     points: ["AI agents", "Digital twins", "Simulation"],
   },
   {
