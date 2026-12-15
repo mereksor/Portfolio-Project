@@ -18,7 +18,7 @@ The site's current work section was out of date: it listed the M.Eng. project to
 | Item | Timing | What the site says |
 |---|---|---|
 | AI Capstone Project | Dec 2026 - May 2027 | Student project under Cornell's contract with the Office of Naval Research (ONR): AI evaluation tools and simulations supporting operations and logistics tooling. Areas: LLM evaluation, harness evaluation, simulation, GitHub Actions, logistics. |
-| Applied AI Research | Ongoing | Student research with Professor Manzoor on AI agents and digital twins. Early design stage. |
+| Applied AI Research | Ongoing | Student research with Professor Manzoor on AI agents and digital twins. Now in early design, culminating in a longer simulation and evaluation, with a long-form blog post coming next semester. |
 | Independent Projects | In the pipeline | Several applied AI projects, not named yet. |
 
 ## Decisions
@@ -29,7 +29,7 @@ The site's current work section was out of date: it listed the M.Eng. project to
 
 ## Out of scope
 
-Capstone and research write-ups (next semester at the earliest), a coursework section, and the resume PDF.
+The capstone write-up and the research blog post (next semester at the earliest), a coursework section, and the resume PDF.
 
 ## Acceptance criteria
 
