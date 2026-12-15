@@ -61,7 +61,7 @@ export default function ResumePage() {
               M.Eng. Operations Research and Information Engineering, Data Analytics concentration
             </p>
             <p className="mt-1 text-sm text-ink-faint">
-              Spring 2027 hybrid semester alongside the B.S.; M.Eng. project anticipated in 2027, topic to be announced
+              Spring 2027 hybrid semester alongside the B.S.
             </p>
           </div>
         </div>
@@ -74,38 +74,44 @@ export default function ResumePage() {
           <div>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h3 className="font-display font-semibold text-ink">
-                AI Automation Contractor
-                <span className="ml-2 inline-block rounded border border-dashed border-border-strong px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-ink-muted">
-                  Upcoming
-                </span>
+                AI Capstone Project
               </h3>
+              <span className="font-mono text-xs text-ink-faint">Dec 2026 &ndash; May 2027</span>
             </div>
-            <p className="font-mono text-sm text-ink-muted">Independent &middot; Contract</p>
-            <ul className="mt-2 space-y-1.5 text-sm text-ink-muted">
-              <li className="flex gap-2">
-                <span className="mt-1.5 text-crimson">&bull;</span>
-                <span>Building AI business automations for clients, connecting existing tools with Python integrations</span>
-              </li>
-              <li className="flex gap-2">
-                <span className="mt-1.5 text-crimson">&bull;</span>
-                <span>Custom software where off-the-shelf tools do not fit the workflow</span>
-              </li>
-            </ul>
+            <p className="font-mono text-sm text-ink-muted">
+              Cornell University &middot; M.Eng. ORIE
+            </p>
+            <p className="mt-2 text-sm text-ink-muted">
+              Student project under Cornell&apos;s contract with the Office of Naval Research (ONR), working on AI evaluation tools and simulations that support operations and logistics tooling. Areas include LLM and harness evaluation, GitHub Actions, and logistics.
+            </p>
           </div>
           <div>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h3 className="font-display font-semibold text-ink">
-                M.Eng. Project
-                <span className="ml-2 inline-block rounded border border-dashed border-border-strong px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-ink-muted">
-                  Anticipated
-                </span>
+                Applied AI Research
               </h3>
-              <span className="font-mono text-xs text-ink-faint">2027</span>
+              <span className="font-mono text-xs text-ink-faint">Ongoing</span>
             </div>
             <p className="font-mono text-sm text-ink-muted">
-              Cornell University &middot; M.Eng. ORIE, Data Analytics
+              Cornell University &middot; with Professor Manzoor
             </p>
-            <p className="mt-2 text-sm text-ink-muted">Topic to be announced.</p>
+            <p className="mt-2 text-sm text-ink-muted">
+              Student research on AI agents and digital twins: using simulation to study how well AI can model the way people make decisions. Now in early design, culminating in a longer simulation and evaluation, with a long-form blog post coming next semester.
+            </p>
+          </div>
+          <div>
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 className="font-display font-semibold text-ink">
+                Independent Projects
+              </h3>
+              <span className="font-mono text-xs text-ink-faint">In the pipeline</span>
+            </div>
+            <p className="font-mono text-sm text-ink-muted">
+              Personal work
+            </p>
+            <p className="mt-2 text-sm text-ink-muted">
+              Several applied AI projects of my own in the pipeline, built outside of coursework and research.
+            </p>
           </div>
         </div>
       </section>

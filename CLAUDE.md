@@ -1,5 +1,5 @@
 # Portfolio — Claude Context
-Last verified: 2026-10-27
+Last verified: 2026-12-15
 
 Personal portfolio site for Merek Soriano. Public-facing, focused on Forward Deployed and Applied AI Engineer recruiting.
 
@@ -78,6 +78,7 @@ npm run lint     # ESLint
 ## Gotchas
 
 - **Content scrub rules for internship work (AEP):** no people's names, internal system/tool names, hostnames, paths, credential details, or dollar figures; round numbers; label small validations as pilots. The AEP work is a clustering pipeline, never a "RAG system". The route optimizer project is permanently off the site. Unconfirmed client work is described generically.
+- **ONR capstone and AI research:** describe in-progress work at a high level and frame it as student work. Check with Merek before adding detail.
 - **Remotion players need `numberOfSharedAudioTags={0}`.** Otherwise the Player preloads silent `data:` audio that the site CSP (`default-src 'self'`) blocks, logging console errors. Set in `PlayerFrame.tsx`.
 - **Custom MDX elements are registered in `components/mdx/mdxComponents.tsx`** and passed to `renderMdx(source, components)`. Add new embeddable components there.
 

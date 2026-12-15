@@ -1,0 +1,42 @@
+{
+  "name": "portfolio",
+  "groups": [
+    { "id": "pages", "label": "Pages" },
+    { "id": "ui", "label": "Components" },
+    { "id": "content", "label": "Content" },
+    { "id": "ops", "label": "Docs, tooling and deploy" }
+  ],
+  "nodes": [
+    { "id": "home", "group": "pages", "label": "Homepage", "detail": "Hero, Now cards, contact", "paths": ["src/app/page.tsx"], "status": "done" },
+    { "id": "projects", "group": "pages", "label": "/projects", "detail": "Index with tag filter", "paths": ["src/app/projects/page.tsx", "src/app/projects/TagFilter.tsx"], "status": "done" },
+    { "id": "detail", "group": "pages", "label": "/projects/[slug]", "detail": "Case studies and deep dives", "paths": ["src/app/projects/[slug]"], "status": "done" },
+    { "id": "resume", "group": "pages", "label": "/resume", "detail": "Hand-coded resume content", "paths": ["src/app/resume"], "status": "done" },
+    { "id": "shell", "group": "pages", "label": "App shell", "detail": "Layout, tokens, sitemap", "paths": ["src/app/layout.tsx", "src/app/globals.css", "src/app/not-found.tsx", "src/app/sitemap.ts", "src/app/robots.ts", "src/app/favicon.ico", "src/lib/site.ts"], "status": "done" },
+
+    { "id": "shared", "group": "ui", "label": "Shared components", "detail": "Nav, rows, badges, motion", "paths": ["src/components/Footer.tsx", "src/components/Header.tsx", "src/components/KineticHeading.tsx", "src/components/MagneticButton.tsx", "src/components/ProjectRow.tsx", "src/components/RotatingWord.tsx", "src/components/ScrollReveal.tsx", "src/components/SignalField.tsx", "src/components/StatusBadge.tsx", "src/lib/useReducedMotion.ts"], "status": "done" },
+    { "id": "mdxui", "group": "ui", "label": "MDX components", "detail": "Registry, diagrams, cards", "paths": ["src/components/mdx/CompatibilityWeights.tsx", "src/components/mdx/Constraint.tsx", "src/components/mdx/DeepDiveCards.tsx", "src/components/mdx/FoundationDiagram.tsx", "src/components/mdx/RoboticsFunnel.tsx", "src/components/mdx/mdxComponents.tsx", "src/components/mdx/players.tsx"], "status": "done" },
+    { "id": "remotion", "group": "ui", "label": "Remotion players", "detail": "Animated explainers", "paths": ["src/components/mdx/remotion"], "status": "done" },
+
+    { "id": "files", "group": "content", "label": "Project MDX", "detail": "Projects and sub-pages", "paths": ["content"], "status": "done" },
+    { "id": "loader", "group": "content", "label": "lib/content.ts", "detail": "Filesystem loader and types", "paths": ["src/lib/content.ts", "src/lib/types.ts"], "status": "done" },
+    { "id": "renderer", "group": "content", "label": "lib/mdx.ts", "detail": "compileMDX + highlighting", "paths": ["src/lib/mdx.ts"], "status": "done" },
+    { "id": "public", "group": "content", "label": "Static files", "detail": "Resume PDF and icons", "paths": ["public"], "status": "done" },
+
+    { "id": "docs", "group": "ops", "label": "Docs", "detail": "PRDs, specs, guides, maps", "paths": ["docs", "CLAUDE.md", "README.md", "SECURITY_CHECKLIST.md", "MAP.md", "map.json"], "status": "done" },
+    { "id": "vercel", "group": "ops", "label": "Config and Vercel", "detail": "Deploys main, CSP headers", "paths": ["next.config.ts", "package.json", "package-lock.json", "tsconfig.json", "eslint.config.mjs", "postcss.config.mjs", ".env.example", ".gitignore"], "status": "done" }
+  ],
+  "edges": [
+    { "from": "shell", "to": "shared", "label": "header, footer" },
+    { "from": "home", "to": "shared" },
+    { "from": "home", "to": "loader", "label": "featured projects" },
+    { "from": "projects", "to": "loader", "label": "all projects" },
+    { "from": "detail", "to": "loader", "label": "project by slug" },
+    { "from": "loader", "to": "files", "label": "reads" },
+    { "from": "detail", "to": "renderer", "label": "MDX source" },
+    { "from": "detail", "to": "mdxui", "label": "component registry" },
+    { "from": "mdxui", "to": "remotion", "label": "lazy load" },
+    { "from": "home", "to": "public", "label": "resume PDF" },
+    { "from": "resume", "to": "public", "label": "resume PDF" },
+    { "from": "vercel", "to": "shell", "label": "builds" }
+  ]
+}
